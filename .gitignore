@@ -1,0 +1,53 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*~
+.DS_Store
+local.properties
+captures/
+.externalNativeBuild/
+caches/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated files
+bin/
+gen/
+out/
+
+# Log files
+*.log
+
+# Android Studio
+androidStudio/
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/libraries/
+.idea/assetWizardSettings.xml
+.idea/shelf/
+.idea/vcs.xml
+
+# User-specific
+*.iml
+**/*.iml
+**/*.iws
+**/*.ipr
+
+# Navigation editor
+.navigation/
